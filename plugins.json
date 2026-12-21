@@ -1,6 +1,25 @@
 {
   "plugins": [
     {
+      "id": "nuri-assistant",
+      "type": "plugin",
+      "category": "ai",
+      "feature": "assistant",
+      "name": {
+        "en": "Nuri assistant",
+        "ko": "누리 비서",
+        "ja": "Nuriアシスタント"
+      },
+      "description": {
+        "en": "Chat in the AI panel to turn what you say into todos and memos. Works with your own server (Ollama) or an API such as OpenAI. Nothing is added until you confirm.",
+        "ko": "AI 창에서 말하면 할 일·메모로 바꿔 줘요. 내 서버(Ollama)나 OpenAI 같은 API로 써요. 확인하기 전에는 아무것도 넣지 않아요.",
+        "ja": "AIパネルで話すとタスクやメモにします。自分のサーバー(Ollama)やOpenAIなどのAPIで使えます。確認するまで何も追加しません。"
+      },
+      "author": "Nuri",
+      "version": "1.0.0",
+      "requires": []
+    },
+    {
       "id": "nuri-mcp",
       "type": "plugin",
       "category": "ai",
