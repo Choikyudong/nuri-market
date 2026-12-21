@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "night-sea",
+      "name": "밤바다",
+      "author": "Nuri",
+      "version": "1.0.0",
+      "scheme": "dark",
+      "colors": {
+        "canvas": "#0b1220",
+        "surface": "#111a2e",
+        "surface-2": "#18233b",
+        "field": "#0e1627",
+        "line": "#24314d",
+        "line-strong": "#344566",
+        "fg": "#e6ecf7",
+        "fg-muted": "#b9c4d8",
+        "fg-subtle": "#8091ad",
+        "accent": "#5ea8ff",
+        "accent-fg": "#071021",
+        "accent-hover": "#7ab8ff",
+        "scrim": "rgb(4 8 16 / 0.55)"
+      }
+    },
+    {
+      "id": "forest",
+      "name": "숲",
+      "author": "Nuri",
+      "version": "1.0.0",
+      "scheme": "light",
+      "colors": {
+        "canvas": "#f2f5f0",
+        "surface": "#fbfcfa",
+        "surface-2": "#e7ede3",
+        "field": "#ffffff",
+        "line": "#d5dfd0",
+        "line-strong": "#b4c4ac",
+        "fg": "#1d2a1e",
+        "fg-muted": "#3f5141",
+        "fg-subtle": "#66786a",
+        "accent": "#2f7d4f",
+        "accent-fg": "#ffffff",
+        "accent-hover": "#276a43"
+      }
+    },
+    {
+      "id": "sand",
+      "name": "모래",
+      "author": "Nuri",
+      "version": "1.0.0",
+      "scheme": "light",
+      "colors": {
+        "canvas": "#f6f1e8",
+        "surface": "#fffcf6",
+        "surface-2": "#efe7d9",
+        "field": "#ffffff",
+        "line": "#e2d6c2",
+        "line-strong": "#c9b79a",
+        "fg": "#2e261b",
+        "fg-muted": "#55493a",
+        "fg-subtle": "#7d6f5d",
+        "accent": "#b0652a",
+        "accent-fg": "#ffffff",
+        "accent-hover": "#975522"
+      }
+    }
+  ]
+}
